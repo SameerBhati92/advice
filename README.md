@@ -1,3 +1,12 @@
+# What is Advice app and how to start this Advice App
+
+This app is basically to get new advice with the click of "Get Advice" button
+By default, it shows a welcome message
+On each click, the counter will increase to show how many pieces of advice you have read.
+
+You can clone this repo and run the "npm run dev" in the command line
+This will fire up the vite and you will get a port on which this app will be live.
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
